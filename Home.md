@@ -1,7 +1,10 @@
-# FitZone
+<h1 align="center">FitZone</h1>
 
-## Group 13 - Team Members:
-* Dharmarathne B.A.M.I.E.   E/19/074
-* Gunasekara M.H.           E/19/124
-* Jayathunga W.W.K.         E/19/166
-* Weerasinghe H.A.S.N.      E/19/424
+<h2 align="center">Group 13 - Team Members:</h2>
+<p align="center">
+Dharmarathne B.A.M.I.E. &nbsp; E/18/077<br>
+Gunasekara M.H. &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E/19/124<br>
+Jayathunga W.W.K. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; E/19/166<br>
+Weerasinghe H.A.S.N. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E/19/424
+</p>
+
