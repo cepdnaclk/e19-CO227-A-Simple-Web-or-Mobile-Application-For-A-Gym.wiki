@@ -1,4 +1,5 @@
 <h1 align="center">FitZone</h1>
+![WhatsApp Image 2023-08-27 at 11 32 27](https://github.com/cepdnaclk/e19-CO227-A-Simple-Web-or-Mobile-Application-For-A-Gym/assets/115539987/077c22b2-fc39-4ed8-8363-d8f056ecb7ad)
 
 <h2 align="center">Group 13 - Team Members:</h2>
 <p align="center">
