@@ -1,8 +1,5 @@
 <h1 align="center">FitZone</h1>
 
-[[File:WhatsApp Image 2023-08-27 at 11.32.27.jpg]]
-
-
 <h2 align="center">Group 13 - Team Members:</h2>
 <p align="center">
 Dharmarathne B.A.M.I.E. &nbsp; E/18/077<br>
