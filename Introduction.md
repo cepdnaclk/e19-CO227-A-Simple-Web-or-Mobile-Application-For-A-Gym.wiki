@@ -1,1 +1,2 @@
 ## Introduction
+The aim of the project is to create a comprehensive web and mobile application that streamlines the processes of appointment scheduling, progress tracking, and communication within a gym environment. 
