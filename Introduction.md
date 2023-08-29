@@ -2,17 +2,18 @@
 The aim of the project is to create a comprehensive web and mobile application that streamlines the processes of appointment scheduling, progress tracking, and communication within a gym environment. 
 
 ## Problems with the Existing System
-* Lack of Reminders
+* Manual Appointment Booking 
+* Appointment Scheduling Challenges
 * Communication Barriers
 * Inefficient Progress Tracking
-* Appointment Scheduling Challenges
 
 ## Background and Motivation
 * [EQUINOX](https://www.equinox.com/)
 * [ANYTIMEFITNESS](https://www.anytimefitness.com/)
 
 ## Objectives
-* Efficient Appointment Management
-* Enhance Progress Tracking and Fitness Management
+* User Friendly  Interface for Easy Appointment Scheduling
+* Notifications/Email for Upcoming Appointments and Reminders
 * Simplified Communication between members and trainers
-* Expand User Base and Engagement
+* Real-time Progress Tracking through Fitness Logs and Measurements
+* Personalized Workout Plan (amount of calorie burn) and Goal Setting
