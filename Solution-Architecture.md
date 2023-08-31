@@ -7,6 +7,7 @@ Develop a user-centric web application that seamlessly connects trainers and tra
 ![](https://github.com/cepdnaclk/e19-CO227-A-Simple-Web-or-Mobile-Application-For-A-Gym/blob/main/docs/images/HomePage.jpeg)
 
 ## Interface of a Trainer
+
 ![](https://github.com/cepdnaclk/e19-CO227-A-Simple-Web-or-Mobile-Application-For-A-Gym/blob/main/docs/images/TRAINER%201.png)
 ![](https://github.com/cepdnaclk/e19-CO227-A-Simple-Web-or-Mobile-Application-For-A-Gym/blob/main/docs/images/TRAINER%202.png)
 
